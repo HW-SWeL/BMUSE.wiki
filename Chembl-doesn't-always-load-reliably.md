@@ -69,3 +69,14 @@ Notice the @ context is at the very end. Fetch it again, and it becomes:
   |  
   | </script>
 ```
+
+## ALSO sometimes there is just no markup
+
+No matter how many times you retrieve it, fetching https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL7034/ produces:
+```
+</script>
+
+<!--- data sets json_ld -->
+
+</body>
+```
