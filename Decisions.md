@@ -27,8 +27,14 @@ import org.apache.clerezza.rdf.core.access.TcManager;
 
 
 ### RDF4J
-
-
+* Underneath uses semargl ; see stacktrace:
+```
+at org.semarglproject.rdf4j.rdf.rdfa.RDF4JRDFaParser.parse(RDF4JRDFaParser.java:111)
+```
+* Cannot handle invalid HTML, eg:
+```
+[Fatal Error] :68:479: The element type "link" must be terminated by the matching end-tag "</link>".
+```
 
 ### Apache Any23
 * https://cwiki.apache.org/confluence/display/ANY23/Librdfa-rdf4j+documentation:
