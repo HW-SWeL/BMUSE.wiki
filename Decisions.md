@@ -6,7 +6,6 @@
 * Needs Jena
 * Needs HTML to be valid?
 
-
 ### https://github.com/semarglproject/semargl
 * Last commit 2016
 * Last release 2016
@@ -40,7 +39,7 @@ at org.semarglproject.rdf4j.rdf.rdfa.RDF4JRDFaParser.parse(RDF4JRDFaParser.java:
 * https://cwiki.apache.org/confluence/display/ANY23/Librdfa-rdf4j+documentation:
 > Any23 uses by default Semargl with the standard RDFa 1.1.
 * I can get this to work and it seems to tolerate invalid HTML (though results are questionable).
-
+* Any23 does both RDFa and JSON-LD, so it a single solution that *mostly* works.
 
 
 
