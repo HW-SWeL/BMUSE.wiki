@@ -1,4 +1,4 @@
-## Which rdfa parser to use
+## Which rdfa parser to use?
 
 ### https://github.com/shellac/java-rdfa
 * Last commit 2016
@@ -43,7 +43,7 @@ at org.semarglproject.rdf4j.rdf.rdfa.RDF4JRDFaParser.parse(RDF4JRDFaParser.java:
 
 
 
-## What to scrape
+## What to scrape?
 
 1. *additionalProperty* is ignored because it is difficult to interpret what the properties relate to. Also, it is not a very *schema* way of modelling data.
 
